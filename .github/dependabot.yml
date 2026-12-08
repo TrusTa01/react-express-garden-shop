@@ -2,21 +2,33 @@ version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
   - package-ecosystem: "npm"
     directory: "/backend"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
   - package-ecosystem: "npm"
     directory: "/frontend"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
   - package-ecosystem: "github-actions"
     directory: "/"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
